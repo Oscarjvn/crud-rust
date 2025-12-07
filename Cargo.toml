@@ -1,0 +1,8 @@
+[package]
+name = "crud"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# Dependencia principal para interactuar con la base de datos MySQL de forma síncrona.
+mysql = "24.0.0"
